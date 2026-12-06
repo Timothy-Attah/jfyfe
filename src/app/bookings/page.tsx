@@ -103,7 +103,7 @@ export default function BookingPage() {
             <img
               src="https://i.pravatar.cc/100?img=47"
               alt="Julie"
-              className="w-[68px] h-[68px] rounded-full object-cover"
+              className="w-17 h-17 rounded-full object-cover"
             />
             <p className="mt-4 text-[14px] font-semibold text-[#1a365d]">
               Julie @ JFyfe Consulting & Coaching
