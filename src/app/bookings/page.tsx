@@ -85,12 +85,12 @@ export default function BookingPage() {
 
   return (
     <div className="min-h-screen bg-[#f8fafc] flex items-center justify-center p-4">
-      <div className="bg-white w-full max-w-[920px] rounded-xl shadow-md overflow-hidden flex flex-col md:flex-row min-h-[650px]">
+      <div className="bg-white w-full max-w-230 rounded-xl shadow-md overflow-hidden flex flex-col md:flex-row min-h-162.5">
         {/* LEFT SIDE - Exactly like screenshot */}
-        <div className="md:w-[380px] p-8 border-r border-gray-100 flex flex-col">
+        <div className="md:w-95 p-8 border-r border-gray-100 flex flex-col">
           {/* Logo - Replace with your logo */}
           <div className="flex justify-center mb-8">
-            <div className="bg-[#0a7a6b] text-white text-center px-5 py-3 rounded-tl-2xl rounded-tr-2xl rounded-bl-2xl rounded-br-[4px] w-[160px]">
+            <div className="bg-[#0a7a6b] text-white text-center px-5 py-3 rounded-tl-2xl rounded-tr-2xl rounded-bl-2xl rounded-br-sm w-40">
               <div className="text-2xl font-black leading-none">JFyfe</div>
               <div className="text-[11px] font-bold leading-tight mt-1">
                 Consulting
