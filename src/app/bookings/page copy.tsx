@@ -102,7 +102,7 @@ export default function BookingPage() {
             <img
               src="https://i.pravatar.cc/100?img=47"
               alt="Julie"
-              className="w-[68px] h-[68px] rounded-full object-cover"
+              className="w-17 h-17 rounded-full object-cover"
             />
             <p className="mt-4 text-[14px] font-semibold text-[#1a365d]">
               Julie @ JFyfe Consulting & Coaching
@@ -166,7 +166,7 @@ export default function BookingPage() {
                       key={i}
                       disabled={!isAvailable && day < 23}
                       onClick={() => setSelectedDate(day)}
-                      className={`h-[42px] w-[42px] mx-auto rounded-full text-[14px] flex items-center justify-center
+                      className={`h-10.5 w-10.5 mx-auto rounded-full text-[14px] flex items-center justify-center
                         ${isSelected ? "bg-[#006bff] text-white font-bold" : ""}
                         ${isAvailable && !isSelected ? "bg-[#eef6ff] text-[#006bff] font-semibold hover:bg-[#dbeafe]" : ""}
                         ${!isAvailable && !isSelected ? "text-gray-700" : ""}
