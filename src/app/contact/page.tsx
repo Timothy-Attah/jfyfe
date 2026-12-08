@@ -164,7 +164,7 @@ export default function ContactPage() {
                 </label>
                 <input
                   type="text"
-                  className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-terracotta/40 focus:border-terracotta transition-all"
+                  className="w-full px-4 py-3 rounded-lg border focus:border-terracotta focus:outline-none focus:ring-2 focus:ring-terracotta/40 transition-all"
                   placeholder="Your Name"
                 />
               </div>
@@ -174,7 +174,7 @@ export default function ContactPage() {
                 </label>
                 <input
                   type="email"
-                  className="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:ring-2 focus:ring-terracotta/40 focus:border-terracotta transition-all"
+                  className="w-full px-4 py-3 rounded-lg border focus:outline-none focus:ring-2 focus:ring-terracotta/40 focus:border-terracotta transition-all"
                   placeholder="Your Email"
                 />
               </div>
