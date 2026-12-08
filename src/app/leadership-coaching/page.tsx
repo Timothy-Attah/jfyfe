@@ -114,7 +114,7 @@ export default function LeadershipCoachingPage() {
 
       {/* CTA + Calendar */}
       <section className="py-16 bg-white">
-        
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -135,7 +135,7 @@ export default function LeadershipCoachingPage() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: 0.15 }}
+            transition={{ duration: 0.4, delay: 0.1 }}
           >
             <Calendly />
           </motion.div>
