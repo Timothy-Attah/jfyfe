@@ -28,7 +28,7 @@ export default function AboutPage() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.7, ease: "easeOut" }}
-            className="relative aspect-[3/4] w-full max-w-sm mx-auto lg:mx-0 shrink-0 rounded-xl overflow-hidden shadow-xl"
+            className="relative aspect-3/4 w-full max-w-sm mx-auto lg:mx-0 shrink-0 rounded-xl overflow-hidden shadow-xl"
           >
             <Image
               src="/images/pix2.png"
