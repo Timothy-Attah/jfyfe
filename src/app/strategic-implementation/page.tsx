@@ -34,7 +34,7 @@ export default function StrategicImplementationPage() {
             >
               <motion.h1
                 variants={fadeUp}
-                transition={{ duration: 0.10 }}
+                transition={{ duration: 0.1 }}
                 className="text-2xl sm:text-3xl font-bold text-terracotta mb-6"
               >
                 Strategic Implementation Consulting
@@ -73,7 +73,7 @@ export default function StrategicImplementationPage() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.14, ease: "easeOut" }}
-              className="relative aspect-[4/3] rounded-xl overflow-hidden shadow-xl"
+              className="relative aspect-4/3 rounded-xl overflow-hidden shadow-xl"
             >
               <Image
                 src="/images/service1.jpg"
@@ -153,7 +153,7 @@ export default function StrategicImplementationPage() {
                 <li>
                   Your organization has multiple initiatives being managed by
                   multiple operations leaders who would benefit from having
-                  access to a friendly neighbourhood strategic advisor to ensure
+                  access to a friendly neighborhood strategic advisor to ensure
                   their success
                 </li>
               </ul>
