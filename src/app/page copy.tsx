@@ -12,7 +12,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row gap-10 lg:gap-14 items-start">
             {/* Photo */}
-            <div className="relative aspect-[3/4] w-full max-w-sm mx-auto lg:mx-0 shrink-0 rounded-xl overflow-hidden shadow-xl">
+            <div className="relative aspect-3/4 w-full max-w-sm mx-auto lg:mx-0 shrink-0 rounded-xl overflow-hidden shadow-xl">
               <Image
                 src="/images/pix1.png"
                 alt="Julie"
@@ -101,7 +101,7 @@ export default function HomePage() {
               href="/strategic-implementation"
               className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all border border-gray-100"
             >
-              <div className="aspect-[4/3] relative overflow-hidden bg-gradient-to-br from-emerald-800 to-emerald-950">
+              <div className="aspect-3/4 relative overflow-hidden bg-linear-to-br from-emerald-800 to-emerald-950">
                 <Image
                   src="/images/service1.jpg"
                   alt="Julie"
@@ -142,7 +142,7 @@ export default function HomePage() {
               href="/leadership-coaching"
               className="group bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-all border border-gray-100"
             >
-              <div className="aspect-[4/3] relative overflow-hidden bg-gradient-to-br from-amber-50 to-orange-100">
+              <div className="aspect-4/3 relative overflow-hidden bg-linear-to-br from-amber-50 to-orange-100">
                 <Image
                   src="/images/service2.jpg"
                   alt="Julie"
